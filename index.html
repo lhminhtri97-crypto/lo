@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Form Ủng Hộ - Nuôi Minh Trí</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: url('https://images.unsplash.com/photo-1522202176988-66273c2fd55f') center/cover no-repeat;
+      min-height: 100vh;
+      color: #fff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    .overlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0,0,0,0.45);
+    }
+    .container {
+      position: relative;
+      max-width: 450px;
+      background: rgba(255,255,255,0.1);
+      backdrop-filter: blur(8px);
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+      z-index: 2;
+    }
+    h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      font-size: 28px;
+      font-weight: bold;
+    }
+    label {
+      font-size: 14px;
+      font-weight: bold;
+    }
+    input, select, textarea {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      margin-bottom: 15px;
+      border-radius: 6px;
+      border: none;
+      outline: none;
+    }
+    button {
+      width: 100%;
+      padding: 12px;
+      background: #ff8c2a;
+      border: none;
+      border-radius: 8px;
+      color: #fff;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    button:hover {
+      background: #ffa75c;
+    }
+  </style>
+</head>
+<body>
+  <div class="overlay"></div>
+  <div class="container">
+    <h2>Ủng Hộ Nuôi Minh Trí</h2>
+    <form action="mailto:lhminhtri.98@gmail.com" method="POST" enctype="text/plain">
+      <label>Mã số người được nhận nuôi</label>
+      <input type="text" value="MT181098" readonly style="background:#e6e6e6; font-weight:bold;"/>
+
+      <label>Họ và tên</label>
+      <input type="text" name="Họ và tên" placeholder="Nhập họ tên" required />
+
+      <label>Số điện thoại</label>
+      <input type="text" name="Số điện thoại" placeholder="Nhập số điện thoại" required />
+
+      <label>Số tiền ủng hộ</label>
+      <select name="Số tiền">
+        <option>100,000</option>
+        <option>200,000</option>
+        <option>500,000</option>
+        <option>1,000,000</option>
+        <option>Khác...</option>
+      </select>
+
+      <label>Lời nhắn</label>
+      <textarea name="Lời nhắn" rows="3" placeholder="Nhập lời nhắn (không bắt buộc)"></textarea>
+
+      <button type="submit">Gửi Ủng Hộ</button>
+    </form>
+  </div>
+</body>
+</html>
